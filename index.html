@@ -1,0 +1,329 @@
+<!DOCTYPE html> <!--Mendeklarasikan tipe dokumen sebagai HTML-->
+<html lang="en"> <!--Menerapkan bahasa Inggris sebagai bahasa tampilan halaman ini-->
+
+<head> <!--Berisi informasi meta dan pengaturan dasar halaman web-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nadiah</title> <!--Judul halaman yang muncul di tab browser-->
+</head>
+
+<style>
+    body { /*Mengatur tampilan keseluruhan halaman web*/
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(135deg, #8ad5dc, #c8e9f2);
+        margin: 0;
+    }
+    .contentwrapper { /*Wrapper utama untuk mengatur tata letak*/
+        display: flex;
+        justify-content: center;
+        text-align: center;
+        margin-top: 0px;
+    }
+    .logo { /*Mengatur logo Kabupaten*/
+        width: auto;
+        padding:30px;
+        padding-left: 50px;
+    }
+     .logo img {
+        width: 160px;
+        height: 190px;
+    }
+    .judul { /*Mengatur bagian judul atau teks utama*/
+        width: 65%;
+        text-align: center;
+        margin-top: 30px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;     
+        justify-content: center; 
+        height: 230px;                
+    }
+    .judul h1 {
+        color: #1e3a8a;
+        font-weight: bold;
+        margin-bottom: 0;
+        margin: 0;
+    }
+    .judul h2 {
+        color: #000000;
+        font-style: italic;
+        margin: 8px 0; 
+    }
+    .judul h3 {
+        color: #000000;
+        font-style: italic;
+        margin: 0;
+    }
+    .list {  /*Mengatur bagian sidebar/list di sebelah kiri*/
+        width: 15%;
+        background-color: #2e66c7;
+        color: rgb(255, 255, 255);
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+        padding: 15px;
+        border-radius: 15px;
+        height: fit-content;
+        margin-top: 20px;
+    }
+    .list ul {
+    padding: 0;
+    margin: 0;
+    }
+    /*Mengatur format tabel dan properti lainnya*/
+    .table {
+        width: 60%;
+        background-color: white;
+        padding: 20px;
+        margin: 20px;
+        border-radius: 10px;
+        box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.1);
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        text-align: center;
+    }
+    .table tr:hover{ /*Menampilkan efek hover ketika kursor diarahkan ke baris tabel*/
+            background-color: #e0f3ff;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 15px rgba(14, 148, 181, 0.2);
+            transition: 0.3s;
+            cursor: pointer;
+    }
+    th,td {
+        border: 1px solid #aec8e8;
+        padding: 10px;
+        text-align: center;
+    }
+    th {
+        background-color: #2e66c7;
+        color: white;
+    }
+</style>
+
+<body> <!--Menampilkan semua elemen yang akan terlihat di browser-->
+<!--Sebagai header yang berisi logo dan judul-->
+    <div class="contentwrapper">
+        <!--Menampilkan gambar logo-->
+        <div class="logo">
+            <img src="logo bantul.png"> <!--Menampilkan logo Kabupaten Bantul-->
+        </div>
+
+        <div class="judul">
+            <!--Menampilkan judul dan tahun-->
+            <h1> SISTEM INFORMASI STATISTIK </h1>
+            <h2> <i>KABUPATEN BANTUL</i></h2>
+            <h3> 2025 </h3>
+        </div>
+    </div>
+<!--Menampilkan konten utama yang berisi sidebar/list dan tabel-->
+    <div class="contentwrapper">
+        <div class="list"> <!--Menampilkan list-->
+            <ul>
+                <b><il>Penduduk</il><br></b>
+                <il>Geografi dan Iklim</il><br>
+                <il>Pemerintahan</il><br>
+                <il>Sosial</il><br>
+                <il>Pertanian</il><br>
+                <il>Industri</il><br>
+                <il>Pariwisata</il><br>
+                <il>Keuangan</il><br>
+            </ul>
+        </div>
+
+        <div class="table"> <!--Menampilkan tabel-->
+            <table border="1"> <!--Menampilkan header dari tabel-->
+                <!--Menampilkan data masing-masing kecamatan-->
+                <tr>
+                    <th>Kecamatan</th>
+                    <th>Laju Pertumbuhan Penduduk per Tahun</th>
+                    <th>Jumlah Penduduk (Ribu)</th>
+                    <th>Kepadatan Penduduk (km²)</th>
+                </tr>
+                <tr>
+                    <td>Banguntapan</td>
+                    <td>0,46</td>
+                    <td>127,6</td>
+                    <td>4.489</td>
+                </tr>
+                <tr>
+                    <td>Bantul</td>
+                    <td>0,47</td>
+                    <td>1.025,8</td>
+                    <td>3.024</td>
+                </tr>
+                <tr>
+                    <td>Bambanglipuro</td>
+                    <td>0,55</td>
+                    <td>41,9</td>
+                    <td>1.816</td>
+                </tr>
+                <tr>
+                    <td>Dlingo</td>
+                    <td>0,55</td>
+                    <td>40,0</td>
+                    <td>672</td>
+                </tr>
+                <tr>
+                    <td>Imogiri</td>
+                    <td>0,71</td>
+                    <td>64,9</td>
+                    <td>1.182</td>
+                </tr>
+                <tr>
+                    <td>Jetis</td>
+                    <td>0,83</td>
+                    <td>61,0</td>
+                    <td>2.592</td>
+                </tr>
+                <tr>
+                    <td>Kasihan</td>
+                    <td>1,66</td>
+                    <td>125,0</td>
+                    <td>3.895</td>
+                </tr>
+                <tr>
+                    <td>Kretek</td>
+                    <td>0,55</td>
+                    <td>31,2</td>
+                    <td>1.179</td>
+                </tr>
+                <tr>
+                    <td>Pajangan</td>
+                    <td>1,15</td>
+                    <td>40,5</td>
+                    <td>1.218</td>
+                </tr>
+                <tr>
+                    <td>Pandak</td>
+                    <td>0,40</td>
+                    <td>52,6</td>
+                    <td>2.169</td>
+                </tr>
+                <tr>
+                    <td>Piyungan</td>
+                    <td>0,73</td>
+                    <td>56,3</td>
+                    <td>1.694</td>
+                </tr>
+                <tr>
+                    <td>Pleret</td>
+                    <td>1,06</td>
+                    <td>52,5</td>
+                    <td>2.170</td>
+                </tr>
+                <tr>
+                    <td>Pundong</td>
+                    <td>0,67</td>
+                    <td>36,2</td>
+                    <td>1.567</td>
+                </tr>
+                <tr>
+                    <td>Sanden</td>
+                    <td>0,44</td>
+                    <td>31,7</td>
+                    <td>1.370</td>
+                </tr>
+                <tr>
+                    <td>Sedayu</td>
+                    <td>0,98</td>
+                    <td>53,5</td>
+                    <td>1.565</td>
+                </tr>
+                <tr>
+                    <td>Sewon</td>
+                    <td>0,75</td>
+                    <td>113,6</td>
+                    <td>4.072</td>
+                </tr>
+                <tr>
+                    <td>Srandakan</td>
+                    <td>0,35</td>
+                    <td>31,2</td>
+                    <td>1.685</td>
+                </tr>
+            </table>
+        </div>
+  </div>
+    </div>
+
+    <style> 
+    /*Mengatur tampilan popup */
+        .popup {
+            display: none;
+            position: fixed;
+            z-index: 999;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+        }
+        .popup-content {
+            background: white;
+            border-radius: 12px;
+            padding: 25px;
+            width: 300px;
+            text-align: center;
+            margin: 10% auto;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            animation: fadeIn 0.3s ease;
+        }
+        .popup-content h3 {
+            margin-top: 0;
+            color: #1e3a8a;
+        }
+        .close {
+            color: rgb(173, 27, 27);
+            float: right;
+            font-size: 22px;
+            cursor: pointer;
+        }
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: scale(0.9);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+    </style>
+    <!--Menampilkan popup berisi detail kecamatan ketika suatu baris diklik-->
+    <div id="popup" class="popup">
+        <div class="popup-content">
+            <span class="close">&times;</span>
+            <h3>Detail Kecamatan</h3>
+            <p id="popupText"></p>
+        </div>
+    </div>
+    <!--Membuat halaman lebih interaktif-->
+    <script>
+        const rows = document.querySelectorAll("table tr");
+        const popup = document.getElementById("popup");
+        const popupText = document.getElementById("popupText");
+        const closeBtn = document.querySelector(".close");
+    //Memberi fungsi klik pada tiap baris tabel
+        rows.forEach((row, index) => {
+            if (index === 0) return;
+            row.addEventListener("click", () => {
+                const cells = row.querySelectorAll("td");
+                const data = `
+        <b>Kecamatan:</b> ${cells[0].textContent}<br>
+        <b>Laju Pertumbuhan Penduduk:</b> ${cells[1].textContent}<br>
+        <b>Jumlah Penduduk (Ribu):</b> ${cells[2].textContent}<br>
+        <b>Kepadatan Penduduk (km²):</b> ${cells[3].textContent}
+      `;
+                popupText.innerHTML = data; //Menampilkan data dalam popup
+                popup.style.display = "block"; //Menampilkan popup di layar
+            });
+        });
+
+        closeBtn.onclick = () => popup.style.display = "none";
+        window.onclick = (event) => {
+            if (event.target == popup) popup.style.display = "none";
+        };
+    </script>
+
+</body>
+</html>
